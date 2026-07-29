@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>API Documentation Generator</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>⚡ API Documentation Generator</h1>
+            <p>Convert Python APIs and OpenAPI schemas into clean developer documentation</p>
+        </div>
+    </header>
+
+
+    <main class="container">
+        <section class="card editor">
+
+            <div class="panel-title">
+                <h3>📝 API Source</h3>
+                <span>Python / JSON</span>
+            </div>
+
+
+            <input
+                    type="file"
+                    id="codeFile"
+                    accept=".py">
+            <button id="generate">
+                🚀 Generate Documentation
+            </button>
+        </section>
+        <section class="card preview-pane">
+
+
+            <div class="panel-title">
+
+                <h3>
+                    📚 Generated README
+                </h3>
+
+
+                <div class="actions">
+
+                    <button id="copy">
+                        📋 Copy
+                    </button>
+
+
+                    <button id="download">
+                        ⬇ Download
+                    </button>
+
+                </div>
+
+            </div>
+            <div id="loading" hidden>
+
+                <div class="loader"></div>
+
+                <p>
+                    Generating documentation...
+                </p>
+
+            </div>
+            <div id="preview">
+
+                <div class="empty">
+
+                    <h2>
+                        Your documentation appears here
+                    </h2>
+
+                    <p>
+                        Add API code and click generate
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="/static/scripts.js"></script>
+</body>
+</html>
