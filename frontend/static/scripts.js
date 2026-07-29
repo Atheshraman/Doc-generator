@@ -86,7 +86,7 @@ generateBtn?.addEventListener("click", async () => {
 
     try {
         const API =
-                "https://your-api.onrender.com";
+                "https://doc-generator-gbvq.onrender.com";
 
         const response = await fetch(`${API}/generate`, {
                 method: "POST",
