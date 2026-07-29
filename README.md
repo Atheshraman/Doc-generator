@@ -240,14 +240,6 @@ Copy or Download README
 
 ---
 
-## 👨‍💻 Author
-
-Athesh Raman
-
-AI & Machine Learning Student
-
----
-
 ## 📄 License
 
 This project is intended for educational and portfolio purposes.
