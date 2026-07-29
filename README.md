@@ -211,22 +211,6 @@ Render Markdown Preview
       ▼
 Copy or Download README
 ```
-
----
-
-## 📸 Screenshots
-
-### Upload Interface
-
-(Add Screenshot)
-
-### Generated Documentation
-
-(Add Screenshot)
-
----
-
-
 ## 📄 License
 
 This project is intended for educational and portfolio purposes.
