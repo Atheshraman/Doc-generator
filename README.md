@@ -226,19 +226,6 @@ Copy or Download README
 
 ---
 
-## 🎯 Future Improvements
-
-- Support Java
-- Support Spring Boot
-- Support Node.js / Express
-- Support Django
-- Support ZIP project uploads
-- Generate sequence diagrams
-- Generate architecture diagrams
-- Export PDF and DOCX
-- Multi-language documentation generation
-
----
 
 ## 📄 License
 
